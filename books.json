@@ -1,0 +1,14 @@
+[
+  {
+    "id": "pdf-01",
+    "title": "البؤساء",
+    "author": "فيكتور هيجو",
+    "category": "روايات مترجمة",
+    "categoryId": 1,
+    "type": "pdf",
+    "description": "الرواية الكاملة في خمس مجلدات",
+    "rating": 4.8,
+    "pages": 496,
+    "downloadUrl": "https://raw.githubusercontent.com/mhmdmarsylalamry222-hub/library-books/main/book1.pdf"
+  }
+]
